@@ -1,0 +1,5 @@
+#nodemodulles
+/node_modules
+
+#env
+.env
